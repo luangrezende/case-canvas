@@ -1,0 +1,6 @@
+bin/
+obj/
+/.build/
+/app/
+*.png
+!docs/images/*.png

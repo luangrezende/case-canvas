@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/PcScreens/PcScreens.csproj" />
+  <Project Path="tests/PcScreens.Tests/PcScreens.Tests.csproj" />
+</Solution>
